@@ -18,11 +18,10 @@ export const profile = {
 }
 
 export const about = [
-  'Desenvolvedor backend Java na Omnilink, empresa de telemática e rastreamento veicular. Mais de 1.500 commits em 5 sistemas em produção: API principal da plataforma, serviço de rotas, de integrações, painel administrativo e worker de rotas.',
+  'Desenvolvedor backend Java na Omnilink, empresa de telemática e rastreamento veicular. Mais de 1.500 commits em 5 sistemas em produção: API principal da plataforma, serviço de rotas, serviço de integrações, painel administrativo e worker de rotas.',
   'Criou projetos do zero, como o serviço de faturamento. Atua em domínios financeiros críticos: integração com Serasa (inclusão e remoção de dívidas, baixa de parcelas, quitação e quebra de acordo), faturamento e ERP (geração assíncrona de demonstrativos em lote com upload multipart para AWS S3) e régua de cobrança (novo motor de campanhas em paralelo, disparos por e-mail e WhatsApp, fila AWS SQS).',
   'Em segurança, trabalha com Keycloak, criptografia AES-GCM, permissões e auditoria. Também atua em otimização de performance e resolução de problemas em produção.',
   'Usa IA no dia a dia: criou skills e agentes com Claude Code que automatizam o fluxo do card do Jira — abrir PR, gerar descrição, revisar e testar.',
-  'Concluindo Ciência da Computação na UFCG.',
 ]
 
 export const stats = [
@@ -40,12 +39,12 @@ export const experience = [
     location: 'Campina Grande, Paraíba, Brasil · Híbrido',
     period: 'nov. 2025 – presente',
     highlights: [
-      'API principal da plataforma (Java, Spring Boot, crítica).',
+      'API principal da plataforma (Java, Spring Boot, sistema crítico).',
       'Criação do serviço de faturamento do zero.',
-      'Evolução da integração com Serasa.',
+      'Evolução da integração com Serasa (inclusão e remoção de dívidas, baixa, quitação e quebra de acordo).',
       'Novo motor da régua de cobrança, com campanhas em paralelo, disparos por e-mail e WhatsApp e fila AWS SQS.',
       'Upload multipart para AWS S3 para demonstrativos financeiros em lote.',
-      'Segurança, performance e resolução de problemas em produção.',
+      'Segurança (Keycloak, AES-GCM, permissões e auditoria) e otimização de performance.',
       'IA e Claude Code para automatizar o fluxo do card do Jira.',
       'Mentoria e onboarding de novos membros, documentação e roteiros de QA.',
     ],
@@ -95,16 +94,12 @@ export const skillGroups = [
     skills: ['PostgreSQL', 'MySQL', 'Microsoft SQL Server'],
   },
   {
-    title: 'Testes e segurança',
-    skills: ['JUnit', 'Mockito', 'Keycloak'],
+    title: 'Testes, segurança e ferramentas',
+    skills: ['JUnit', 'Mockito', 'Keycloak', 'Git'],
   },
   {
     title: 'Frontend e outras linguagens',
     skills: ['React', 'TypeScript', 'Node.js', 'Python', 'C#'],
-  },
-  {
-    title: 'Ferramentas',
-    skills: ['Git'],
   },
 ]
 
@@ -121,7 +116,7 @@ export const projects = [
     title: 'Veredalume Editorial',
     period: 'nov. 2026 – presente',
     description:
-      'Escritório editorial com seis agentes de IA. Fila persistente com prioridades e dependências, checkpoints, limite de execuções simultâneas, eventos em tempo real por WebSocket (STOMP) e servidor MCP próprio.',
+      'Escritório editorial com 6 agentes de IA. Fila persistente com prioridades e dependências, checkpoints, limite de execuções simultâneas, eventos em tempo real por WebSocket (STOMP) e servidor MCP próprio.',
     tech: [
       'Java 21',
       'Spring Boot',
